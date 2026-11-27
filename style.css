@@ -1,0 +1,220 @@
+:root {
+    --pink-bg: #fff0f6;
+    --pink-soft: #ffe3ec;
+    --pink-border: #ffc2d4;
+    --pink-main: #ff4d8d;
+    --pink-grad-start: #ff5c8a;
+    --pink-grad-end: #ff85a1;
+    --text-dark: #4a152b;
+    --text-muted: #7a3b55;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--pink-bg);
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--pink-grad-start), var(--pink-grad-end));
+    color: var(--white);
+    text-align: center;
+    padding: 48px 20px 56px;
+    border-bottom-left-radius: 36px;
+    border-bottom-right-radius: 36px;
+    box-shadow: 0 10px 25px rgba(255, 77, 141, 0.22);
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.22);
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+.main-wrapper {
+    width: 100%;
+    max-width: 1140px;
+    margin: -28px auto 40px;
+    padding: 0 20px;
+    flex: 1;
+}
+
+/* Gaya Foto Bersama */
+.group-photo-section {
+    margin-bottom: 32px;
+}
+
+.group-photo-card {
+    background: var(--white);
+    border: 2px solid var(--pink-border);
+    border-radius: 24px;
+    padding: 16px;
+    box-shadow: 0 12px 28px rgba(255, 92, 138, 0.14);
+    text-align: center;
+}
+
+.group-photo-card img {
+    width: 100%;
+    max-height: 440px;
+    object-fit: cover;
+    border-radius: 18px;
+    background-color: var(--pink-soft);
+    display: block;
+}
+
+.group-photo-caption {
+    padding: 16px 10px 6px;
+}
+
+.group-photo-caption h2 {
+    font-size: 1.35rem;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+}
+
+.group-photo-caption p {
+    font-size: 0.95rem;
+    color: var(--pink-main);
+    font-weight: 600;
+}
+
+/* Grid Kartu Anggota */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 28px;
+}
+
+.profile-card {
+    background: var(--white);
+    border: 2px solid var(--pink-border);
+    border-radius: 24px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow: 0 12px 28px rgba(255, 92, 138, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 34px rgba(255, 92, 138, 0.22);
+}
+
+.avatar-ring {
+    width: 124px;
+    height: 124px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, var(--pink-grad-start), var(--pink-grad-end));
+    margin-bottom: 14px;
+}
+
+.avatar-ring img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: var(--pink-soft);
+}
+
+.nickname {
+    background-color: var(--pink-soft);
+    color: var(--pink-main);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.profile-card h2 {
+    font-size: 1.3rem;
+    color: var(--text-dark);
+    margin-bottom: 14px;
+}
+
+.message {
+    width: 100%;
+    background-color: #fff7fa;
+    border-left: 4px solid var(--pink-main);
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.info-list {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+    background-color: var(--pink-bg);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    font-size: 0.92rem;
+}
+
+.info-list li {
+    margin-bottom: 8px;
+}
+
+.info-list li:last-child {
+    margin-bottom: 0;
+}
+
+.btn-ig {
+    margin-top: auto;
+    display: inline-block;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 0.92rem;
+    background: linear-gradient(135deg, var(--pink-grad-start), var(--pink-grad-end));
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.btn-ig:hover {
+    filter: brightness(0.95);
+    transform: scale(1.01);
+}
+
+.footer {
+    text-align: center;
+    padding: 18px 20px;
+    background-color: var(--pink-soft);
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
